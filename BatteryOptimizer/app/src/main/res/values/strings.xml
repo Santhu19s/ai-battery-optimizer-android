@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Battery Optimizer</string>
+    <string name="battery_status">Battery Status: %1$d%%</string>
+    <string name="battery_error">Unable to read battery level</string>
+
+    <string name="cpu_usage">CPU Usage:</string>
+    <string name="brightness_level">Brightness Level:</string>
+    <string name="wifi_status">WiFi Status:</string>
+    <string name="bluetooth_status">Bluetooth Status:</string>
+
+</resources>
